@@ -5,6 +5,20 @@ import {Narrowable} from './_Internal'
  * must extend `W` and have the same properties - no more, no less.
  * @param A
  * @param W
+ * @example
+ * ```ts
+ * import {F} from 'ts-toolbelt'
+ *
+ * declare function exactUser<A>(user: F.Exact<A, {
+ *     name: string
+ *     age: number
+ * }>): A
+ *
+ * const test0 = exactUser({name: 'Ada', age: 36})
+ *
+ * // @ts-expect-error
+ * const test1 = exactUser({name: 'Ada', age: 36, active: true})
+ * ```
  */
 type Exact<A, W> =
 W extends unknown ?
