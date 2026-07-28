@@ -1,5 +1,13 @@
 /**
  * An entry of `IterationMap`
+ * @example
+ * ```ts
+ * import {I} from 'ts-toolbelt'
+ *
+ * type test0 = I.IterationOf<3> // [3, '+', '2', '4', '-3']
+ * type test1 = I.Pos<test0>     // 3
+ * type test2 = I.Pos<I.Next<test0>> // 4
+ * ```
  */
 export type Iteration = [
     value: number,
