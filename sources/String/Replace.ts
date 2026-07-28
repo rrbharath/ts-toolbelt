@@ -14,6 +14,13 @@ type _Replace<S extends string, R extends Literal, W extends Literal> =
  * @param S
  * @param R
  * @param W
+ * @example
+ * ```ts
+ * import {S} from 'ts-toolbelt'
+ *
+ * type test0 = S.Replace<'user/:id', ':id', '42'> // 'user/42'
+ * type test1 = S.Replace<'a-b-c', '-', '_'>       // 'a_b_c'
+ * ```
  */
 export type Replace<S extends string, R extends Literal, W extends Literal> =
     _Replace<S, R, W> extends infer X
