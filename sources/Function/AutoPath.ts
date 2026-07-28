@@ -70,7 +70,7 @@ type _AutoPath<A, P extends string, D extends string, SP extends List<Index> = S
  * @param O to work on
  * @param P path of `O`
  * @param D (?=`'.'`) delimiter for path
- *
+ * @example
  * ```ts
  * declare function get<O extends object, P extends string>(
  *     object: O, path: AutoPath<O, P>
