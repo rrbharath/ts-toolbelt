@@ -19,6 +19,13 @@ type _Split<S extends string, D extends string = ''> =
  * Split `S` by `D` into a [[List]]
  * @param S to split up
  * @param D to split at
+ * @example
+ * ```ts
+ * import {S} from 'ts-toolbelt'
+ *
+ * type test0 = S.Split<'a.b.c', '.'> // ['a', 'b', 'c']
+ * type test1 = S.Split<'abc'>        // ['a', 'b', 'c']
+ * ```
  */
 export type Split<S extends string, D extends string = ''> =
     _Split<S, D> extends infer X
