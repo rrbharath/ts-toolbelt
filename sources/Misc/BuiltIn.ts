@@ -68,11 +68,18 @@
  */
 
 
-/**
- * @hidden
- */
 // type WebAssembly = never
 
+/**
+ * Built-in object types
+ * @example
+ * ```ts
+ * import {M} from 'ts-toolbelt'
+ *
+ * type test0 = Date extends M.BuiltIn ? 1 : 0          // 1
+ * type test1 = {name: string} extends M.BuiltIn ? 1 : 0 // 0
+ * ```
+ */
 export type BuiltIn =
     | Function
     | Error
