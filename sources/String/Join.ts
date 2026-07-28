@@ -15,6 +15,13 @@ type _Join<T extends List, D extends string> =
  * Concat many literals together
  * @param T to concat
  * @param D to delimit
+ * @example
+ * ```ts
+ * import {S} from 'ts-toolbelt'
+ *
+ * type test0 = S.Join<['a', 'b', 'c']>      // 'abc'
+ * type test1 = S.Join<['a', 'b', 'c'], '-'> // 'a-b-c'
+ * ```
  */
 export type Join<T extends List<Literal>, D extends string = ''> =
     _Join<T, D> extends infer X
